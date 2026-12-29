@@ -16,3 +16,4 @@ VibeLab 提交测试工程：**Unity 导出工程用例（第 4 个）**。
 ## 版本变更
 
 - v1.1 / versionCode 2：用于 VibeLab「版本更新」用例的第二条 commit（同一仓库、新 Commit ID），构建行为与首版一致
+- v1.2 / versionCode 3：第三条 commit（同一仓库、新 Commit ID），继续用于版本更新用例
